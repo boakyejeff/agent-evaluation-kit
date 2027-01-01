@@ -1,5 +1,7 @@
 # eval-kit
 
+Author: Jeffrey Appiagyei (@boakyejeff)
+
 A small evaluation kit for an enterprise support agent, built for a follow-up
 to Xcede in Dec 2026. Synthetic data only. This is an evaluation harness built
 for this follow-up, never past employment work.
