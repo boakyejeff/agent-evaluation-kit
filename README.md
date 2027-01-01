@@ -1,4 +1,4 @@
-# eval-kit
+# agent-evaluation-kit
 
 Author: Jeffrey Appiagyei (@boakyejeff)
 
