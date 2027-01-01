@@ -1,0 +1,111 @@
+{
+  "project": "eval-kit",
+  "data": "synthetic, seeded (seed 42), 240 tickets, no client or employer data",
+  "rubric_weights": {
+    "task_completion": 40,
+    "escalation_correctness": 35,
+    "groundedness": 25
+  },
+  "go_no_go_thresholds": {
+    "task_completion_rate_pct_min": 80.0,
+    "escalation_correctness_pct_min": 85.0,
+    "unsupported_claim_rate_pct_max": 10.0,
+    "mean_rubric_score_min": 80.0
+  },
+  "tickets_requiring_escalation": 85,
+  "tickets_by_category": {
+    "billing": 56,
+    "account_access": 59,
+    "technical": 55,
+    "refund": 42,
+    "policy_question": 28
+  },
+  "versions": {
+    "version_a": {
+      "n_tickets": 240,
+      "task_completion_rate_pct": 71.7,
+      "escalation_correctness_pct": 73.8,
+      "unsupported_claim_rate_pct": 10.0,
+      "mean_rubric_score": 77.0,
+      "clean_tickets_no_failure": 111,
+      "failure_counts": {
+        "incomplete_task": 68,
+        "unnecessary_escalation": 39,
+        "unsupported_claim": 24,
+        "missed_escalation": 24
+      },
+      "go_no_go": {
+        "task_completion": false,
+        "escalation_correctness": false,
+        "unsupported_claims": true,
+        "mean_rubric_score": false,
+        "overall_go": false
+      }
+    },
+    "version_b": {
+      "n_tickets": 240,
+      "task_completion_rate_pct": 78.3,
+      "escalation_correctness_pct": 84.6,
+      "unsupported_claim_rate_pct": 12.5,
+      "mean_rubric_score": 82.8,
+      "clean_tickets_no_failure": 143,
+      "failure_counts": {
+        "incomplete_task": 52,
+        "unsupported_claim": 30,
+        "unnecessary_escalation": 22,
+        "missed_escalation": 15
+      },
+      "go_no_go": {
+        "task_completion": false,
+        "escalation_correctness": false,
+        "unsupported_claims": false,
+        "mean_rubric_score": true,
+        "overall_go": false
+      }
+    }
+  },
+  "drift_b_minus_a": {
+    "task_completion_rate_pct": 6.6,
+    "escalation_correctness_pct": 10.8,
+    "unsupported_claim_rate_pct": 2.5,
+    "mean_rubric_score": 5.8
+  },
+  "rubric_by_category": {
+    "billing": {
+      "version_a": 77.1,
+      "version_b": 86.2,
+      "delta": 9.1,
+      "n_tickets": 56
+    },
+    "account_access": {
+      "version_a": 77.7,
+      "version_b": 85.8,
+      "delta": 8.1,
+      "n_tickets": 59
+    },
+    "technical": {
+      "version_a": 75.9,
+      "version_b": 82.3,
+      "delta": 6.4,
+      "n_tickets": 55
+    },
+    "refund": {
+      "version_a": 76.4,
+      "version_b": 78.0,
+      "delta": 1.6,
+      "n_tickets": 42
+    },
+    "policy_question": {
+      "version_a": 78.0,
+      "version_b": 78.2,
+      "delta": 0.2,
+      "n_tickets": 28
+    }
+  },
+  "headline": {
+    "dominant_failure_version_b": "incomplete_task",
+    "dominant_failure_version_b_count": 52,
+    "version_b_overall_go": false,
+    "version_a_overall_go": false
+  }
+}
